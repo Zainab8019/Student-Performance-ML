@@ -7,8 +7,6 @@ Projet académique en groupe de trois : analyse des performances des étudiants 
 Source : UCI Machine Learning Repository — Student Performance  
 https://archive.ics.uci.edu/dataset/320/student+performance
 
-Pour commencer, téléchargez `student-mat.csv` et placez-le dans le dossier `dataset/`. Le fichier n'est pas inclus dans ce dépôt ZIP.
-
 ## Problématique
 
 - Classification : prédire la réussite (`Pass = 1` si `G3 >= 10`, sinon `0`).
