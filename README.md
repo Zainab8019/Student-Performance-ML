@@ -6,6 +6,12 @@ Ce projet a été réalisé dans le cadre de notre Master en groupe de trois. Il
 
 L'objectif est de mieux comprendre les facteurs liés à la réussite scolaire et de tester plusieurs modèles pour prédire les résultats des étudiants.
 
+## Rapport du projet
+
+Le rapport complet du projet est disponible ici :
+
+[Consulter le rapport PDF](rapport/rapport_student_performance_KHALIL_ZAHID_BAALI.pdf)
+
 ## Dataset
 
 Nous utilisons le dataset **Student Performance** provenant de l'UCI Machine Learning Repository.
